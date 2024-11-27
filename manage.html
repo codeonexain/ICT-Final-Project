@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore - FAST Airlines</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f8ff; /* Light background */
+        }
+
+        header {
+            background-color: #007bb5; /* Dark blue header */
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav ul {
+            list-style-type: none;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .explore-container {
+            padding: 40px 10%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2.5em;
+            color: #007bb5;
+            margin-bottom: 30px;
+        }
+
+        .services, .offers, .booking {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .service, .offer, .booking-item {
+            flex-basis: 30%;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .service:hover, .offer:hover, .booking-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .service img, .offer img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .service h3, .offer h3 {
+            color: #007bb5;
+            margin-top: 10px;
+        }
+
+        .offer p {
+            font-style: italic;
+        }
+
+        footer {
+            background-color: #007bb5;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        /* Responsive Styles */
+        @media screen and (max-width: 768px) {
+            .services, .offers, .booking {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .service, .offer, .booking-item {
+                flex-basis: 80%;
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>FAST Airlines</h1>
+        <nav>
+            <ul>
+                <li><a href="practice.html">Home</a></li>
+                <li><a href="flights.html">Flights</a></li>
+                <li><a href="explore.html">Explore</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="explore-container">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services">
+            <div class="service">
+                <img src="comfort.jpg" alt="Comfort">
+                <h3>Comfort</h3>
+                <p>Enjoy world-class amenities, comfortable seating, and a stress-free flying experience.</p>
+            </div>
+
+            <div class="service">
+                <img src="wifi.jpg" alt="WiFi">
+                <h3>In-Flight Wi-Fi</h3>
+                <p>Stay connected with fast in-flight Wi-Fi during your journey across the globe.</p>
+            </div>
+
+            <div class="service">
+                <img src="meals.jpg" alt="Meals">
+                <h3>Gourmet Meals</h3>
+                <p>Savor delicious gourmet meals designed to make your flight enjoyable.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Special Offers</h2>
+        <div class="offers">
+            <div class="offer">
+                <img src="offer1.jpg" alt="Offer 1">
+                <h3>20% Off Summer Travel</h3>
+                <p>Book your tickets for summer travel and get 20% off on all flights!</p>
+            </div>
+
+            <div class="offer">
+                <img src="offer2.jpg" alt="Offer 2">
+                <h3>Free Upgrade to Business Class</h3>
+                <p>Enjoy a free upgrade to Business Class when booking first-class flights!</p>
+            </div>
+
+            <div class="offer">
+                <img src="offer3.jpg" alt="Offer 3">
+                <h3>Family Pack Discounts</h3>
+                <p>Book tickets for the whole family and receive a special discount!</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Book Your Flight Now</h2>
+        <div class="booking">
+            <div class="booking-item">
+                <img src="booking1.jpg" alt="Book Now">
+                <h3>Book a Flight</h3>
+                <p>Choose your destination, select a flight, and book in just a few clicks.</p>
+                <a href="flights.html"><button>Book Now</button></a>
+            </div>
+
+            <div class="booking-item">
+                <img src="booking2.jpg" alt="Special Offers">
+                <h3>Check Special Offers</h3>
+                <p>Explore amazing discounts and offers for your next travel adventure.</p>
+                <a href="offers.html"><button>Explore Offers</button></a>
+            </div>
+
+            <div class="booking-item">
+                <img src="booking3.jpg" alt="Customer Service">
+                <h3>Customer Support</h3>
+                <p>Need help? Contact our support team for assistance with your bookings.</p>
+                <a href="contact.html"><button>Contact Us</button></a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 FAST Airlines. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
